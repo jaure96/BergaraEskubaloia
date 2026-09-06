@@ -1,0 +1,98 @@
+.content {
+  padding: var(--space-20) 0;
+}
+
+.content .container {
+  max-width: 700px;
+}
+
+.intro {
+  font-size: var(--text-lg);
+  color: var(--color-neutral-600);
+  line-height: var(--leading-relaxed);
+  margin-bottom: var(--space-10);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.field label {
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+  color: var(--color-neutral-800);
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: var(--space-3) var(--space-4);
+  border: 1.5px solid var(--color-neutral-300);
+  border-radius: var(--radius-md);
+  font-size: var(--text-base);
+  color: var(--color-neutral-900);
+  background-color: var(--color-white);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+  resize: vertical;
+  font-family: var(--font-sans);
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(26, 58, 92, 0.1);
+}
+
+.anonymousRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.anonymousRow input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  accent-color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+.anonymousRow label {
+  font-size: var(--text-base);
+  color: var(--color-neutral-800);
+  cursor: pointer;
+}
+
+.success {
+  background-color: #d4edda;
+  border: 1px solid #28a745;
+  border-radius: var(--radius-lg);
+  padding: var(--space-16);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-6);
+}
+
+.successIcon {
+  font-size: 4rem;
+  color: var(--color-success);
+}
+
+.success p {
+  font-size: var(--text-xl);
+  font-weight: var(--font-medium);
+  color: var(--color-neutral-800);
+}

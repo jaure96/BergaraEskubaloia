@@ -1,0 +1,33 @@
+{
+  "page_title": "Noticias",
+  "page_subtitle": "Últimas noticias e información del club",
+  "categories": {
+    "all": "Todas",
+    "club": "Club",
+    "match": "Partido",
+    "event": "Evento"
+  },
+  "article": {
+    "read_more": "Leer más",
+    "back": "Volver a todas las noticias",
+    "published": "Publicado el"
+  },
+  "empty": "Aún no hay noticias.",
+  "articles": {
+    "season_start": {
+      "title": "¡Temporada 2025-26 en marcha!",
+      "excerpt": "Todos los equipos de Bergara Eskubaloia ya han comenzado la temporada. ¡Bienvenidos a todos!",
+      "body": "Todos los equipos de Bergara Eskubaloia han comenzado la temporada 2025-26. Los entrenamientos están de nuevo en marcha y los deportistas han comenzado con mucha energía. Este año, más de seis equipos competirán. ¡Bienvenidos a todos y que sea un gran año!"
+    },
+    "new_coach": {
+      "title": "Nuevo entrenador en el equipo infantil",
+      "excerpt": "El equipo infantil tiene un nuevo entrenador este año. ¡Bienvenido!",
+      "body": "El equipo infantil recibe un nuevo entrenador este año. Su experiencia y conocimiento serán una gran contribución para el equipo. ¡Le damos una cálida bienvenida!"
+    },
+    "tournament": {
+      "title": "Torneo Municipal 2025",
+      "excerpt": "Bergara Eskubaloia ha participado en el torneo municipal de Gipuzkoa.",
+      "body": "Bergara Eskubaloia ha participado en el torneo municipal de Gipuzkoa y ha obtenido excelentes resultados. ¡Enhorabuena a todos los jugadores y entrenadores!"
+    }
+  }
+}

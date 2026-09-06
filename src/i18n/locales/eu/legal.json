@@ -1,0 +1,35 @@
+{
+  "notice": {
+    "page_title": "Lege-oharra",
+    "content": "Webgune honen jabea Bergara Eskubaloia da, Bergaran kokatua (Gipuzkoa). Webgune honetako edukia informazio helburuekin eskaintzen da eta inolako bermerik gabe. Bergara Eskubaloiak eskubidea gordetzen du edozein unetan edukia aldatzeko. Webgune honetako edukia kopiatu edo banatzea debekatuta dago jabetzaren baimenik gabe."
+  },
+  "privacy": {
+    "page_title": "Pribatutasun-politika",
+    "intro": "Bergara Eskubaloiak zure pribatutasuna errespetatzen du. Politika honek gure webgunean zure datu pertsonalak nola biltzen eta erabiltzen ditugun azaltzen du.",
+    "data_collected": {
+      "title": "Biltzen Ditugun Datuak",
+      "body": "Kontaktu formularioa erabiltzean, zure izena, helbide elektronikoa eta idatzi duzuna biltzen dugu. Datu hauek zuri erantzuteko soilik erabiltzen dira."
+    },
+    "data_use": {
+      "title": "Datuen Erabilpena",
+      "body": "Zure datuak ez dira hirugarrenekin partekatuko eta ez dira merkatu helburuetarako erabiliko. Datuak behin erantzun ondoren ezabatzen dira."
+    },
+    "rights": {
+      "title": "Zure Eskubideak",
+      "body": "Datuak ikusteko, zuzentzeko edo ezabatzeko eskubidea duzu. Gurekin harremanetan jar zaitez informazio gehiago nahi izanez gero."
+    }
+  },
+  "cookies": {
+    "page_title": "Cookie-politika",
+    "intro": "Webgune honek cookie-ak erabiltzen ditu zure esperientzia hobetzeko.",
+    "types": {
+      "title": "Cookie Motak",
+      "essential": { "title": "Ezinbesteko cookie-ak", "body": "Webgunearen funtzionamendurako beharrezkoak dira eta ezin dira desgaitu." },
+      "analytics": { "title": "Analitika cookie-ak", "body": "Google Analytics bidez webgunearen bisita estatistikak biltzen ditugu. Anonimoak dira." }
+    },
+    "manage": {
+      "title": "Cookie-ak Kudeatu",
+      "body": "Cookie-ak nabigatzaileen ezarpenetatik kudeatu daitezke. Cookie guztiak desgaitzeak webgunearen zati batzuek ondo ez funtzionatzea ekar dezake."
+    }
+  }
+}

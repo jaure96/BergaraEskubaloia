@@ -1,0 +1,29 @@
+{
+  "page_title": "Kluba",
+  "page_subtitle": "Bergara Eskubaloia ezagutu",
+  "history": {
+    "title": "Gure Historia",
+    "body1": "Bergara Eskubaloia 1980ko hamarkadan sortu zen Bergarako eskubaloia sustatzeko xedearekin. Urteetan zehar, kirol grina duten haur, gazte eta helduen komunitatean bilakatu da.",
+    "body2": "Gure ibilbidean zehar, belaunaldi ugari igaro dira gure instalazioetatik, eta gaur egun ere elkarteko balio berak mantentzen ditugu: errespetua, lana eta taldekidetasuna.",
+    "body3": "Egun, Bergara Eskubaloia herrian errotu den kluba da, familientzako erreferentzia puntua eta gazteentzako kirol eta pertsonalitate hazketarako lekua."
+  },
+  "mission": {
+    "title": "Gure Xedea",
+    "body": "Eskubaloia praktikaren bidez balioak transmititzea eta Bergarako komunitatearekin konprometituta egotea, kirolak norbanakoen garapenean duen papera azpimarratuz."
+  },
+  "values": {
+    "title": "Gure Balioak",
+    "respect": { "title": "Errespetua", "body": "Taldekideak, aurkariaketa arbitroak errespetatzen ditugu." },
+    "teamwork": { "title": "Taldekidetasuna", "body": "Elkarrekin hobeak gara. Taldea bakarka baino indartsuagoa da." },
+    "effort": { "title": "Lana eta Esfortzua", "body": "Etengabeko hobetze bidea onartzen dugu, irabaziz edo galduz." },
+    "inclusion": { "title": "Inklusibitatea", "body": "Maila edo adinaren araberako bereizketarik gabe, denok ongi etorriak." }
+  },
+  "staff": {
+    "title": "Gure Taldea",
+    "subtitle": "Kluba aurrera ateratzen duten pertsonak",
+    "president": "Presidentea",
+    "coach": "Entrenatzailea",
+    "manager": "Kudeatzailea",
+    "placeholder_name": "Izena Abizena"
+  }
+}

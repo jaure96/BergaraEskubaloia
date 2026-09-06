@@ -1,0 +1,23 @@
+{
+  "page_title": "Sugerencias",
+  "page_subtitle": "Tus sugerencias son importantes",
+  "intro": "Usa este espacio para enviar sugerencias o comentarios de familias, jugadores o personal del club. También se puede enviar de forma anónima.",
+  "form": {
+    "name": "Nombre (opcional)",
+    "name_placeholder": "Tu nombre o anónimo",
+    "anonymous": "Enviar de forma anónima",
+    "category": "Categoría",
+    "categories": {
+      "general": "General",
+      "training": "Entrenamiento",
+      "facilities": "Instalaciones",
+      "communication": "Comunicación",
+      "other": "Otro"
+    },
+    "message": "Tu sugerencia",
+    "message_placeholder": "Escribe tu sugerencia aquí...",
+    "submit": "Enviar",
+    "success": "¡Gracias por tu sugerencia! La leeremos con mucha atención.",
+    "error": "Algo salió mal. Por favor, inténtalo de nuevo."
+  }
+}

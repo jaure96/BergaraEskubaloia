@@ -1,0 +1,26 @@
+.header {
+  margin-bottom: var(--space-10);
+}
+
+.centered {
+  text-align: center;
+}
+
+.title {
+  font-size: var(--text-3xl);
+  font-weight: var(--font-bold);
+  color: var(--color-primary);
+  margin-bottom: var(--space-3);
+}
+
+.subtitle {
+  font-size: var(--text-lg);
+  color: var(--color-neutral-600);
+  max-width: 600px;
+  line-height: var(--leading-relaxed);
+}
+
+.centered .subtitle {
+  margin-left: auto;
+  margin-right: auto;
+}

@@ -1,0 +1,151 @@
+.whoSection {
+  padding: var(--space-20) 0;
+  background-color: var(--color-neutral-50);
+}
+
+.whoCard {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.whoCard h2 {
+  font-size: var(--text-3xl);
+}
+
+.whoCard p {
+  font-size: var(--text-lg);
+  line-height: var(--leading-relaxed);
+}
+
+.processSection {
+  padding: var(--space-20) 0;
+}
+
+.sectionTitle {
+  font-size: var(--text-3xl);
+  margin-bottom: var(--space-10);
+}
+
+.steps {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  max-width: 800px;
+}
+
+.step {
+  display: flex;
+  gap: var(--space-6);
+  align-items: flex-start;
+}
+
+.stepNumber {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  font-size: var(--text-xl);
+  font-weight: var(--font-bold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.stepContent {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.stepContent h3 {
+  font-size: var(--text-xl);
+  color: var(--color-primary);
+}
+
+.stepContent p {
+  font-size: var(--text-base);
+  line-height: var(--leading-relaxed);
+}
+
+.categoriesSection {
+  padding: var(--space-20) 0;
+  background-color: var(--color-neutral-50);
+}
+
+.tableWrapper {
+  overflow-x: auto;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--color-white);
+}
+
+.table th {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  padding: var(--space-4) var(--space-6);
+  text-align: left;
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.table td {
+  padding: var(--space-4) var(--space-6);
+  border-bottom: 1px solid var(--color-neutral-200);
+  font-size: var(--text-base);
+  color: var(--color-neutral-800);
+}
+
+.table tr:last-child td {
+  border-bottom: none;
+}
+
+.table tr:nth-child(even) td {
+  background-color: var(--color-neutral-50);
+}
+
+.ctaSection {
+  padding: var(--space-20) 0;
+  background-color: var(--color-primary);
+}
+
+.cta {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-6);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.cta h2 {
+  font-size: var(--text-3xl);
+  color: var(--color-white);
+}
+
+.cta p {
+  font-size: var(--text-lg);
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.cta a {
+  background-color: var(--color-secondary);
+  color: var(--color-primary);
+}
+
+.cta a:hover {
+  background-color: var(--color-secondary-light);
+  color: var(--color-primary);
+}

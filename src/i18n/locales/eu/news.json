@@ -1,0 +1,33 @@
+{
+  "page_title": "Berriak",
+  "page_subtitle": "Klubaren azken berriak eta informazioa",
+  "categories": {
+    "all": "Denak",
+    "club": "Kluba",
+    "match": "Partida",
+    "event": "Ekitaldia"
+  },
+  "article": {
+    "read_more": "Irakurri gehiago",
+    "back": "Berri guztietara itzuli",
+    "published": "Argitaratua"
+  },
+  "empty": "Oraindik ez dago berriak.",
+  "articles": {
+    "season_start": {
+      "title": "2025-26 denboraldia hasita!",
+      "excerpt": "Bergara Eskubaloiaren talde guztiak denboraldia hasita dute. Ongietorria denei!",
+      "body": "Bergara Eskubaloiaren talde guztiak 2025-26 denboraldia hasita dute. Entrenamenduak berriro abian daude eta kirolariek gogotsu hartu dute abiapuntu berria. Aurten, sei taldetatik gora ariko gara lehiaketan. Ongietorria denei eta urte on!"
+    },
+    "new_coach": {
+      "title": "Entrenatzaile berria infantil taldean",
+      "excerpt": "Infantil taldeak entrenatzaile berria du aurten. Ongietorria!",
+      "body": "Infantil taldeak entrenatzaile berria jasotzen du aurten. Bere esperientzia eta jakintza handiko ekarpena izango da taldearentzat. Pozik egiten diogu ongietorria!"
+    },
+    "tournament": {
+      "title": "Txapelketa Udala 2025",
+      "excerpt": "Bergara Eskubaloia Gipuzkoako udal txapelketan parte hartu du.",
+      "body": "Bergara Eskubaloia Gipuzkoako udal txapelketan parte hartu du eta emaitza bikainak lortu ditu. Zorionak jokalari eta entrenatzaile guztiei!"
+    }
+  }
+}

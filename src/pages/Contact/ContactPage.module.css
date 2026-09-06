@@ -1,0 +1,81 @@
+.content {
+  padding: var(--space-20) 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-12);
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    grid-template-columns: 1.5fr 1fr;
+  }
+}
+
+.formSection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.formSection h2 {
+  font-size: var(--text-2xl);
+}
+
+.infoSection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.infoSection h2 {
+  font-size: var(--text-2xl);
+}
+
+.infoList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.infoItem {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.infoItem dt {
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  color: var(--color-neutral-600);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.infoItem dd {
+  font-size: var(--text-base);
+  color: var(--color-neutral-800);
+}
+
+.infoItem dd a {
+  color: var(--color-primary);
+  text-decoration: none;
+  font-weight: var(--font-medium);
+}
+
+.infoItem dd a:hover {
+  text-decoration: underline;
+}
+
+.mapPlaceholder {
+  background-color: var(--color-neutral-200);
+  border-radius: var(--radius-lg);
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--text-lg);
+  color: var(--color-neutral-600);
+}

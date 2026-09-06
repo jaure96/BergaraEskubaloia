@@ -1,0 +1,46 @@
+{
+  "nav": {
+    "home": "Hasiera",
+    "club": "Kluba",
+    "teams": "Taldeak",
+    "registration": "Izena Eman",
+    "regulations": "Araudia",
+    "protocols": "Protokoloak",
+    "sponsors": "Babeslea",
+    "contact": "Kontaktua",
+    "news": "Berriak",
+    "matches": "Partidak",
+    "gallery": "Galeria",
+    "suggestions": "Iradokizunak",
+    "menu_open": "Menua ireki",
+    "menu_close": "Menua itxi"
+  },
+  "footer": {
+    "tagline": "Bergarako eskubaloia kluba. Familia eta kirolaren arteko topagunea.",
+    "legal_notice": "Lege-oharra",
+    "privacy": "Pribatutasun-politika",
+    "cookies": "Cookie-politika",
+    "social": "Sare sozialak",
+    "rights": "Eskubide guztiak erreserbatuta"
+  },
+  "cta": {
+    "register": "Izena eman",
+    "learn_more": "Gehiago ikasi",
+    "contact": "Jarri harremanetan",
+    "back": "Itzuli",
+    "send": "Bidali",
+    "read_more": "Irakurri gehiago",
+    "view_all": "Denak ikusi"
+  },
+  "language": {
+    "switch": "Aldatu hizkuntza",
+    "eu": "Euskara",
+    "es": "Castellano"
+  },
+  "meta": {
+    "site_name": "Bergara Eskubaloia",
+    "description": "Bergarako eskubaloia kluba. Familientzako leku seguru eta konfiantzazkoa."
+  },
+  "loading": "Kargatzen...",
+  "error": "Errorea gertatu da. Saiatu berriro."
+}

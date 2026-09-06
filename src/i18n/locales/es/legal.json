@@ -1,0 +1,35 @@
+{
+  "notice": {
+    "page_title": "Aviso Legal",
+    "content": "El titular de este sitio web es Bergara Eskubaloia, con sede en Bergara (Gipuzkoa). El contenido de este sitio web se ofrece con fines informativos y sin garantía de ningún tipo. Bergara Eskubaloia se reserva el derecho a modificar el contenido en cualquier momento. Está prohibido copiar o distribuir el contenido de este sitio web sin el permiso del propietario."
+  },
+  "privacy": {
+    "page_title": "Política de Privacidad",
+    "intro": "Bergara Eskubaloia respeta tu privacidad. Esta política explica cómo recopilamos y utilizamos tus datos personales en nuestro sitio web.",
+    "data_collected": {
+      "title": "Datos que Recopilamos",
+      "body": "Al usar el formulario de contacto, recopilamos tu nombre, dirección de correo electrónico y el mensaje que has escrito. Estos datos se utilizan únicamente para responderte."
+    },
+    "data_use": {
+      "title": "Uso de los Datos",
+      "body": "Tus datos no se compartirán con terceros ni se utilizarán con fines comerciales. Los datos se eliminan una vez que se ha respondido."
+    },
+    "rights": {
+      "title": "Tus Derechos",
+      "body": "Tienes derecho a ver, corregir o eliminar tus datos. Ponte en contacto con nosotros si deseas más información."
+    }
+  },
+  "cookies": {
+    "page_title": "Política de Cookies",
+    "intro": "Este sitio web utiliza cookies para mejorar tu experiencia.",
+    "types": {
+      "title": "Tipos de Cookies",
+      "essential": { "title": "Cookies esenciales", "body": "Son necesarias para el funcionamiento del sitio web y no se pueden desactivar." },
+      "analytics": { "title": "Cookies analíticas", "body": "Recopilamos estadísticas de visitas al sitio web a través de Google Analytics. Son anónimas." }
+    },
+    "manage": {
+      "title": "Gestionar Cookies",
+      "body": "Las cookies se pueden gestionar desde la configuración del navegador. Desactivar todas las cookies puede hacer que algunas partes del sitio web no funcionen correctamente."
+    }
+  }
+}

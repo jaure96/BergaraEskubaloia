@@ -1,0 +1,27 @@
+{
+  "page_title": "Babeslea",
+  "page_subtitle": "Gure laguntzaileak eta babeslea",
+  "intro": "Bergara Eskubaloia gaur egun egoteko modua babeslea zaren enpresa eta erakundeen laguntzari esker da. Haiei esker, kiroldegiak, uniformeak eta jarduerak finantzatu ahal izaten ditugu.",
+  "current": {
+    "title": "Gure Babeslea",
+    "subtitle": "Haiei esker posible da"
+  },
+  "tiers": {
+    "gold": "Urrezko Babeslea",
+    "silver": "Zilarrezko Babeslea",
+    "bronze": "Brontzezko Babeslea"
+  },
+  "become": {
+    "title": "Babesle Bihurtu",
+    "subtitle": "Enpresa zure eta komunitatearen arteko lotura",
+    "why_title": "Zergatik Bergara Eskubaloia babestu?",
+    "reasons": [
+      "Webgunean eta uniformeetan ikusgarritasuna",
+      "Bergarako komunitatearekiko konpromisoa",
+      "Kirol balioak eta familia giroa babesten",
+      "Partida eta ekitaldi guztietan presentzia"
+    ],
+    "contact_cta": "Informazioa eskatu",
+    "jersey_note": "Babesleek taldeen jersey argazkiak jaso ditzakete beren lokaletan erabiltzeko."
+  }
+}

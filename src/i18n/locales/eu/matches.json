@@ -1,0 +1,24 @@
+{
+  "page_title": "Partidak",
+  "page_subtitle": "Datozen partidak eta jarduerak",
+  "upcoming": {
+    "title": "Datozen Partidak",
+    "home": "Etxean",
+    "away": "Kanpoan",
+    "venue": "Lekua",
+    "vs": "vs",
+    "date": "Data",
+    "time": "Ordua",
+    "empty": "Ez dago programatutako partidarik momentuz. Laster eguneratuko dugu!"
+  },
+  "activities": {
+    "title": "Jarduerak eta Ekitaldiak",
+    "subtitle": "Inportanteak diren datak eta ekitaldiak"
+  },
+  "social": {
+    "title": "Sare Sozialetan",
+    "subtitle": "Gure azken eguneratuak Instagram-en ikusi",
+    "follow_cta": "Jarraitu @bergaraeskubaloia"
+  },
+  "no_matches": "Ez dago programatutako partidarik momentuz. Laster eguneratuko dugu!"
+}

@@ -1,0 +1,40 @@
+{
+  "page_title": "Reglamento",
+  "page_subtitle": "Normas de funcionamiento del club",
+  "intro": "Estas normas son para todos los miembros del club: jugadores, padres y voluntarios. Conocer y respetar estas normas garantiza un entorno positivo y seguro para todos.",
+  "general": {
+    "title": "Normas Generales",
+    "items": [
+      "Se actuará con pleno respeto hacia los entrenadores, todos los jugadores, árbitros y personal de las instalaciones.",
+      "Se requiere puntualidad estricta a las instalaciones en entrenamientos y partidos.",
+      "Se deberá usar el uniforme deportivo en entrenamientos y partidos.",
+      "El uso de teléfonos móviles está prohibido durante los entrenamientos y partidos.",
+      "El comportamiento de los padres debe contribuir a mejorar la imagen que representa el club."
+    ]
+  },
+  "conduct": {
+    "title": "Normas de Conducta",
+    "items": [
+      "El comportamiento deportivo adecuado y el respeto son imprescindibles.",
+      "No se aceptan mensajes de odio, insultos ni discriminación de ningún tipo.",
+      "Ante cualquier problema, primero se debe hablar con el entrenador/a.",
+      "Los conflictos se resolverán a través de los canales internos del club."
+    ]
+  },
+  "training": {
+    "title": "Entrenamientos",
+    "items": [
+      "Si no se puede asistir al entrenamiento, se debe avisar al entrenador/a el día anterior.",
+      "No se pueden acumular más de tres ausencias injustificadas.",
+      "Se vendrá al polideportivo con el equipo y la ropa adecuada."
+    ]
+  },
+  "equipment": {
+    "title": "Equipamiento",
+    "items": [
+      "El club cubre parte del coste del uniforme. Para el precio, hablar con la gestora.",
+      "Se pide cuidar el uniforme lo mejor posible.",
+      "En caso de pérdida, el coste del uniforme de repuesto correrá a cargo de los padres."
+    ]
+  }
+}

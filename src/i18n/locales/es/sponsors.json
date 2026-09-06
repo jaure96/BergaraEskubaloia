@@ -1,0 +1,27 @@
+{
+  "page_title": "Patrocinadores",
+  "page_subtitle": "Nuestros colaboradores y patrocinadores",
+  "intro": "Bergara Eskubaloia existe hoy en día gracias a la ayuda de las empresas e instituciones que nos patrocinan. Gracias a ellos podemos financiar instalaciones, uniformes y actividades.",
+  "current": {
+    "title": "Nuestros Patrocinadores",
+    "subtitle": "Gracias a ellos es posible"
+  },
+  "tiers": {
+    "gold": "Patrocinador Oro",
+    "silver": "Patrocinador Plata",
+    "bronze": "Patrocinador Bronce"
+  },
+  "become": {
+    "title": "Conviértete en Patrocinador",
+    "subtitle": "El vínculo entre tu empresa y la comunidad",
+    "why_title": "¿Por qué patrocinar Bergara Eskubaloia?",
+    "reasons": [
+      "Visibilidad en la web y en los uniformes",
+      "Compromiso con la comunidad de Bergara",
+      "Apoyo a los valores deportivos y al ambiente familiar",
+      "Presencia en todos los partidos y eventos"
+    ],
+    "contact_cta": "Solicitar información",
+    "jersey_note": "Los patrocinadores pueden recibir fotos de los equipos con la camiseta para usar en sus locales."
+  }
+}

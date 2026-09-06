@@ -1,0 +1,121 @@
+.gallerySection {
+  padding: var(--space-20) 0;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-bottom: var(--space-10);
+}
+
+.filterBtn {
+  padding: var(--space-2) var(--space-5);
+  border: 1.5px solid var(--color-neutral-300);
+  border-radius: var(--radius-full);
+  background: none;
+  cursor: pointer;
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+  color: var(--color-neutral-600);
+  transition: all var(--transition-fast);
+}
+
+.filterBtn:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.filterActive {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+.filterActive:hover {
+  color: var(--color-white);
+}
+
+.empty {
+  font-size: var(--text-lg);
+  color: var(--color-neutral-500);
+  text-align: center;
+  padding: var(--space-16) 0;
+}
+
+.grid {
+  columns: 2;
+  gap: var(--space-4);
+}
+
+@media (min-width: 640px) {
+  .grid {
+    columns: 3;
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    columns: 4;
+  }
+}
+
+.item {
+  break-inside: avoid;
+  margin-bottom: var(--space-4);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  cursor: pointer;
+  transition: opacity var(--transition-fast);
+  position: relative;
+}
+
+.item:hover {
+  opacity: 0.85;
+}
+
+.itemImg {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.itemLabel {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: var(--space-2) var(--space-3);
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.7), transparent);
+  color: var(--color-white);
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+}
+
+.videosSection {
+  padding: var(--space-20) 0;
+  background-color: var(--color-neutral-50);
+}
+
+.videosTitle {
+  font-size: var(--text-3xl);
+  margin-bottom: var(--space-3);
+}
+
+.videosSubtitle {
+  font-size: var(--text-lg);
+  color: var(--color-neutral-600);
+  margin-bottom: var(--space-8);
+}
+
+.videoPlaceholder {
+  background-color: var(--color-neutral-800);
+  border-radius: var(--radius-lg);
+  height: 360px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--text-2xl);
+  color: var(--color-neutral-400);
+  max-width: 800px;
+}

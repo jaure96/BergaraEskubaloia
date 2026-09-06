@@ -1,0 +1,29 @@
+{
+  "hero": {
+    "title": "Gure kluba, gure familia.",
+    "subtitle": "Eskubaloia Bergaran. Haurrentzat, gazteentzat eta familientzat.",
+    "cta_primary": "Izena eman",
+    "cta_secondary": "Kluba ezagutu"
+  },
+  "quicklinks": {
+    "title": "Zer eskaintzen dugu?",
+    "teams": { "label": "Gure Taldeak", "desc": "Benjaminak, alebinak, infantilak eta gehiago" },
+    "registration": { "label": "Izena Eman", "desc": "Hasi kirol bidaia gurekin" },
+    "matches": { "label": "Partidak", "desc": "Datozen partidak eta egutegia" },
+    "contact": { "label": "Kontaktua", "desc": "Galderarik duzu? Hitz egin gurekin" }
+  },
+  "teaser": {
+    "title": "Bergara Eskubaloia Kluba",
+    "body": "Bergara Eskubaloia Bergaran errotu den kirol klub bat da. Familia guztientzako leku seguru eta konfiantzazko bat eskaintzen dugu, haurrek eta gazteek kirolaren bidez balioak ikas ditzaten. Gure xedea ez da soilik jokoa irakasten: lagun arteko giroa, errespetua eta talde lana ere transmititzen ditugu.",
+    "cta": "Gehiago irakurri"
+  },
+  "sponsors_teaser": {
+    "title": "Gure Babeslea",
+    "subtitle": "Haien laguntzarik gabe ezinezkoa litzateke",
+    "cta": "Babesle bihurtu"
+  },
+  "news_teaser": {
+    "title": "Azken Berriak",
+    "cta": "Berri guztiak ikusi"
+  }
+}

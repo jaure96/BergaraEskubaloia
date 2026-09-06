@@ -1,0 +1,29 @@
+{
+  "page_title": "Club",
+  "page_subtitle": "Conoce Bergara Eskubaloia",
+  "history": {
+    "title": "Nuestra Historia",
+    "body1": "Bergara Eskubaloia nació en la década de 1980 con el objetivo de promover el balonmano en Bergara. A lo largo de los años, se ha convertido en una comunidad de niños, jóvenes y adultos apasionados por el deporte.",
+    "body2": "A lo largo de nuestra trayectoria, numerosas generaciones han pasado por nuestras instalaciones, y hoy seguimos manteniendo los mismos valores que nos fundaron: respeto, esfuerzo y compañerismo.",
+    "body3": "Hoy en día, Bergara Eskubaloia es un club arraigado en la localidad, un punto de referencia para las familias y un lugar de crecimiento deportivo y personal para los jóvenes."
+  },
+  "mission": {
+    "title": "Nuestra Misión",
+    "body": "Transmitir valores a través de la práctica del balonmano y mantener un compromiso con la comunidad de Bergara, destacando el papel del deporte en el desarrollo personal."
+  },
+  "values": {
+    "title": "Nuestros Valores",
+    "respect": { "title": "Respeto", "body": "Respetamos a los compañeros, rivales y árbitros en todo momento." },
+    "teamwork": { "title": "Trabajo en Equipo", "body": "Juntos somos mejores. El equipo es más fuerte que el individuo." },
+    "effort": { "title": "Esfuerzo y Trabajo", "body": "Aceptamos el camino de mejora continua, ganando o perdiendo." },
+    "inclusion": { "title": "Inclusividad", "body": "Sin distinción de nivel o edad, todos son bienvenidos." }
+  },
+  "staff": {
+    "title": "Nuestro Equipo",
+    "subtitle": "Las personas que hacen posible el club",
+    "president": "Presidente/a",
+    "coach": "Entrenador/a",
+    "manager": "Gestor/a",
+    "placeholder_name": "Nombre Apellido"
+  }
+}

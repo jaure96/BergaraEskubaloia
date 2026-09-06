@@ -1,0 +1,16 @@
+{
+  "page_title": "Galeria",
+  "page_subtitle": "Gure klubaren momentuak",
+  "categories": {
+    "all": "Denak",
+    "teams": "Taldeak",
+    "matches": "Partidak",
+    "training": "Entrenamendua",
+    "events": "Ekitaldiak"
+  },
+  "videos": {
+    "title": "Bideoak",
+    "subtitle": "Gure kanal sozialetan argitaratutako bideoak"
+  },
+  "empty": "Oraindik ez dago argazkirik kategoria honetan."
+}

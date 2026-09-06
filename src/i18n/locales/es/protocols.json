@@ -1,0 +1,44 @@
+{
+  "page_title": "Protocolos",
+  "page_subtitle": "Instrucciones para situaciones especiales",
+  "intro": "Estos protocolos son una guía para familias y entrenadores sobre cómo actuar ante situaciones especiales. Para cualquier duda, recomendamos ponerse en contacto con el club.",
+  "injury": {
+    "title": "Protocolo de Lesiones",
+    "steps": [
+      "Si un jugador/a siente una lesión o dolor, debe avisar inmediatamente al entrenador/a.",
+      "El/la entrenador/a aplicará los primeros auxilios o, si es necesario, derivará al médico.",
+      "Se enviará una notificación a los padres/madres.",
+      "El/la deportista no entrenará ni jugará hasta que el/la entrenador/a dé el permiso.",
+      "Tras la recuperación, se realizará una vuelta progresiva."
+    ]
+  },
+  "absence": {
+    "title": "Protocolo de Ausencias",
+    "steps": [
+      "Si no se puede asistir al entrenamiento o partido, se debe informar al entrenador/a el día anterior.",
+      "Las ausencias injustificadas no son aceptables.",
+      "Si se acumulan más de tres avisos, el/la entrenador/a del equipo hablará con la familia.",
+      "Para participar en partidos oficiales es obligatorio asistir a un número mínimo de entrenamientos."
+    ]
+  },
+  "travel": {
+    "title": "Protocolo de Viajes",
+    "steps": [
+      "Se necesita permiso de los padres cuando se juega fuera, para los menores de edad.",
+      "El lugar y la hora del viaje se comunicarán a las familias con antelación.",
+      "Todos los jugadores/as estarán bajo la supervisión del entrenador/a o voluntarios autorizados.",
+      "Los jugadores/as deberán llevar el uniforme y el equipo adecuado.",
+      "En los viajes se aplican las mismas normas: respeto, puntualidad y compañerismo."
+    ]
+  },
+  "emergency": {
+    "title": "Protocolo de Emergencia",
+    "steps": [
+      "En caso de emergencia médica, llamar inmediatamente al 112.",
+      "El/la entrenador/a notificará a los padres/madres.",
+      "El botiquín está disponible en todos los polideportivos.",
+      "El club nunca dejará a nadie solo ante este tipo de situaciones.",
+      "Contacto: la gestora del club tiene un número para emergencias."
+    ]
+  }
+}

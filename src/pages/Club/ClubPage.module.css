@@ -1,0 +1,152 @@
+.history {
+  padding: var(--space-20) 0;
+}
+
+.historyInner {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-12);
+  align-items: start;
+}
+
+@media (min-width: 1024px) {
+  .historyInner {
+    grid-template-columns: 2fr 1fr;
+  }
+}
+
+.historyText {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.historyText h2 {
+  font-size: var(--text-3xl);
+}
+
+.historyText p {
+  font-size: var(--text-lg);
+  line-height: var(--leading-relaxed);
+}
+
+.historyImage {
+  border-radius: var(--radius-xl);
+}
+
+.mission {
+  padding: var(--space-16) 0;
+  background-color: var(--color-primary);
+}
+
+.missionCard {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.missionCard h2 {
+  font-size: var(--text-3xl);
+  color: var(--color-white);
+}
+
+.missionCard p {
+  font-size: var(--text-xl);
+  color: rgba(255, 255, 255, 0.85);
+  line-height: var(--leading-relaxed);
+}
+
+.values {
+  padding: var(--space-20) 0;
+  background-color: var(--color-neutral-50);
+}
+
+.valuesTitle {
+  font-size: var(--text-3xl);
+  text-align: center;
+  margin-bottom: var(--space-10);
+}
+
+.valuesGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-6);
+}
+
+@media (min-width: 1024px) {
+  .valuesGrid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.valueCard {
+  background-color: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.valueCard h3 {
+  font-size: var(--text-xl);
+  color: var(--color-primary);
+}
+
+.valueCard p {
+  font-size: var(--text-sm);
+  line-height: var(--leading-relaxed);
+}
+
+.staff {
+  padding: var(--space-20) 0;
+}
+
+.staffTitle {
+  font-size: var(--text-3xl);
+  text-align: center;
+  margin-bottom: var(--space-3);
+}
+
+.staffSubtitle {
+  text-align: center;
+  font-size: var(--text-lg);
+  color: var(--color-neutral-600);
+  margin-bottom: var(--space-10);
+}
+
+.staffGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--space-6);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.staffCard {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.staffPhoto {
+  width: 160px;
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.staffCard h4 {
+  font-size: var(--text-lg);
+  color: var(--color-primary);
+}
+
+.staffCard p {
+  font-size: var(--text-sm);
+  color: var(--color-neutral-600);
+}

@@ -1,0 +1,46 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "club": "Club",
+    "teams": "Equipos",
+    "registration": "Inscripción",
+    "regulations": "Reglamento",
+    "protocols": "Protocolos",
+    "sponsors": "Patrocinadores",
+    "contact": "Contacto",
+    "news": "Noticias",
+    "matches": "Partidos",
+    "gallery": "Galería",
+    "suggestions": "Sugerencias",
+    "menu_open": "Abrir menú",
+    "menu_close": "Cerrar menú"
+  },
+  "footer": {
+    "tagline": "El club de balonmano de Bergara. Punto de encuentro entre familia y deporte.",
+    "legal_notice": "Aviso legal",
+    "privacy": "Política de privacidad",
+    "cookies": "Política de cookies",
+    "social": "Redes sociales",
+    "rights": "Todos los derechos reservados"
+  },
+  "cta": {
+    "register": "Inscríbete",
+    "learn_more": "Saber más",
+    "contact": "Contáctanos",
+    "back": "Volver",
+    "send": "Enviar",
+    "read_more": "Leer más",
+    "view_all": "Ver todos"
+  },
+  "language": {
+    "switch": "Cambiar idioma",
+    "eu": "Euskara",
+    "es": "Castellano"
+  },
+  "meta": {
+    "site_name": "Bergara Eskubaloia",
+    "description": "El club de balonmano de Bergara. Un lugar seguro y de confianza para las familias."
+  },
+  "loading": "Cargando...",
+  "error": "Ha ocurrido un error. Por favor, inténtalo de nuevo."
+}

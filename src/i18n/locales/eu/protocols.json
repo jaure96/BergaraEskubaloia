@@ -1,0 +1,44 @@
+{
+  "page_title": "Protokoloak",
+  "page_subtitle": "Egoera berezietarako jarraibideak",
+  "intro": "Protokolo hauek familien eta entrenatzaileen lagungarri dira egoera berezien aurrean nola jokatu jakiteko. Edozein zalantzarentzat, kluba harremanetan jartzea gomendatzen dugu.",
+  "injury": {
+    "title": "Lesioen Protokoloa",
+    "steps": [
+      "Jokalariak lesio edo min bat sentitzen badu, berehala entrenatzaileari abisatu behar dio.",
+      "Entrenatzaileak lehen sorospenak aplikatuko ditu edo beharrezkoa bada, medikuarengana bideratuko du.",
+      "Gurasoei jakinarazpen bat bidaliko zaie.",
+      "Kirolariak ez du entrenatuko edo jokorik jolasten entrenatzaileak baimenak eman arte.",
+      "Berreskurapenaren ondoren, itzulera progresibo bat egingo da."
+    ]
+  },
+  "absence": {
+    "title": "Gabezien Protokoloa",
+    "steps": [
+      "Entrenamendura edo partidara ezin bada etorri, entrenatzaileari aurreko egunean jakinarazi behar zaio.",
+      "Justifikatu gabeko absentziak ez dira onargarriak.",
+      "Hiru abisu baino gehiago pilatuz gero, taldea entrenatzaileak familiarekin hitz egingo du.",
+      "Partida ofizialetan parte hartzeko nahitaezkoa da entrenamendu kopuru minimoetara joatea."
+    ]
+  },
+  "travel": {
+    "title": "Bidaien Protokoloa",
+    "steps": [
+      "Gurasoen baimena behar da kanpoan jokatzen denean, adingabeentzat.",
+      "Bidaia tokia eta ordua aldez aurretik jakinaraziko zaie familiei.",
+      "Jokalari guztiak entrenatzailearen edo baimendutako boluntarien gainbegiralapean egongo dira.",
+      "Jokalariek uniformea eta ekipo egokia eraman beharko dute.",
+      "Bidaietan arau berdinak aplikatzen dira: errespetua, puntualitatea eta taldekidetasuna."
+    ]
+  },
+  "emergency": {
+    "title": "Larrialdi Protokoloa",
+    "steps": [
+      "Larrialdi medikoen kasuan, berehala 112 deitu.",
+      "Entrenatzaileak gurasoei jakinaraziko die.",
+      "Botikina eskuragarri dago kiroldegi guztietan.",
+      "Kluba ez da inoiz mota honetako egoerekin bakarrik utziko.",
+      "Kontaktua: klubaren kudeatzaileak larrialdietarako numero bat du."
+    ]
+  }
+}

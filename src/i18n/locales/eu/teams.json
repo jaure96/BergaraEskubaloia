@@ -1,0 +1,32 @@
+{
+  "page_title": "Gure Taldeak",
+  "page_subtitle": "Kategoria bakoitzeko taldeei buruzko informazioa",
+  "categories": {
+    "benjamines": "Benjaminak",
+    "alevines": "Alebinak",
+    "infantiles": "Infantilak",
+    "cadetes": "Kadeteak",
+    "juveniles": "Gazteak",
+    "senior": "Seniorra"
+  },
+  "ages": {
+    "benjamines": "8-10 urte",
+    "alevines": "10-12 urte",
+    "infantiles": "12-14 urte",
+    "cadetes": "14-16 urte",
+    "juveniles": "16-18 urte",
+    "senior": "+18 urte"
+  },
+  "card": {
+    "coach": "Entrenatzailea",
+    "players": "Jokalari",
+    "schedule": "Ordutegia",
+    "age_range": "Adin tartea",
+    "contact": "Harremanetan jarri"
+  },
+  "join_cta": {
+    "title": "Zure umea talde batera sartu nahi duzu?",
+    "body": "Gurekin harremanetan jarri eta toki egongo dugula ziurtatuko dugu.",
+    "cta": "Izena eman"
+  }
+}

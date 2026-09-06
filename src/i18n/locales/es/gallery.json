@@ -1,0 +1,16 @@
+{
+  "page_title": "Galería",
+  "page_subtitle": "Momentos de nuestro club",
+  "categories": {
+    "all": "Todas",
+    "teams": "Equipos",
+    "matches": "Partidos",
+    "training": "Entrenamiento",
+    "events": "Eventos"
+  },
+  "videos": {
+    "title": "Vídeos",
+    "subtitle": "Vídeos publicados en nuestros canales sociales"
+  },
+  "empty": "Aún no hay fotos en esta categoría."
+}

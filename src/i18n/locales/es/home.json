@@ -1,0 +1,29 @@
+{
+  "hero": {
+    "title": "Nuestro club, nuestra familia.",
+    "subtitle": "Balonmano en Bergara. Para niños, jóvenes y familias.",
+    "cta_primary": "Inscríbete",
+    "cta_secondary": "Conoce el club"
+  },
+  "quicklinks": {
+    "title": "¿Qué ofrecemos?",
+    "teams": { "label": "Nuestros Equipos", "desc": "Benjamines, alevines, infantiles y más" },
+    "registration": { "label": "Inscripción", "desc": "Empieza tu camino en el deporte con nosotros" },
+    "matches": { "label": "Partidos", "desc": "Próximos partidos y calendario" },
+    "contact": { "label": "Contacto", "desc": "¿Tienes alguna pregunta? Habla con nosotros" }
+  },
+  "teaser": {
+    "title": "Club Bergara Eskubaloia",
+    "body": "Bergara Eskubaloia es un club deportivo arraigado en Bergara. Ofrecemos un lugar seguro y de confianza para todas las familias, donde los niños y jóvenes pueden aprender valores a través del deporte. Nuestro objetivo no es solo enseñar el juego: también transmitimos camaradería, respeto y trabajo en equipo.",
+    "cta": "Leer más"
+  },
+  "sponsors_teaser": {
+    "title": "Nuestros Patrocinadores",
+    "subtitle": "Sin su ayuda no sería posible",
+    "cta": "Conviértete en patrocinador"
+  },
+  "news_teaser": {
+    "title": "Últimas Noticias",
+    "cta": "Ver todas las noticias"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "page_title": "Araudia",
+  "page_subtitle": "Klubaren funtzionamendu arauak",
+  "intro": "Arau hauek klub osoko kizkide guztientzako dira: jokalari, guraso eta boluntarioentzat. Arau hauek ezagutzeak eta betetzeak ingurune positiboa eta segurua bermatzen du denentzat.",
+  "general": {
+    "title": "Arau Orokorrak",
+    "items": [
+      "Errespetu osoz jokatuko da entrenatzaileekin, jokalari guztiekin, arbitroekin eta instalazioetako langileekinekin.",
+      "Instalazioetarako puntualitate zorrotza eskatzen da entrenamenduetan eta partidetan.",
+      "Kirol uniformea erabili beharko da entrenamenduetan eta partidetan.",
+      "Telefono mugikorren erabilera debekatuta dago entrenamenduen eta partidetan.",
+      "Kluba ordezkatzen duten jarrerak hobetzen lagundu behar dute gurasoen jarrerek."
+    ]
+  },
+  "conduct": {
+    "title": "Portaera Arauak",
+    "items": [
+      "Kirol jokabide egokia eta errespetua beharrezkoak dira.",
+      "Gorroto mezuak, laidoak edo diskriminazio edozein motakoa ez da onartzen.",
+      "Arazoen aurrean, lehenengo entrenatzailearekin hitz egin behar da.",
+      "Gatazkak klub barne bideen bidez konponduko dira."
+    ]
+  },
+  "training": {
+    "title": "Entrenamenduak",
+    "items": [
+      "Entrenamendura ezin bada etorri, entrenatzaileari aurreko egunean abisatu behar zaio.",
+      "Hiru abisu baino gehiago pilatu ezin dira justifikatu gabe.",
+      "Kiroldegira ekipo eta jantziekin etorriko da."
+    ]
+  },
+  "equipment": {
+    "title": "Ekipamendua",
+    "items": [
+      "Kluba uniformearen kostuaren zati bat ordaintzen du. Prezioa kudeatzailearekin hitz egin.",
+      "Uniformea ahalik eta onena zaintzea eskatzen da.",
+      "Galtzen bada, ordezko uniformearen kostua gurasoen kontu izango da."
+    ]
+  }
+}

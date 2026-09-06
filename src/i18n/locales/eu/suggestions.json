@@ -1,0 +1,23 @@
+{
+  "page_title": "Iradokizunak",
+  "page_subtitle": "Zure iradokizunak garrantzitsuak dira",
+  "intro": "Familiek, jokalari edo kluba langileen iradokizunak edo iruzkinak bidaltzeko leku hau erabili. Anonimoki ere bidali daiteke.",
+  "form": {
+    "name": "Izena (aukerazkoa)",
+    "name_placeholder": "Zure izena edo anonimoa",
+    "anonymous": "Anonimoki bidali",
+    "category": "Kategoria",
+    "categories": {
+      "general": "Orokorra",
+      "training": "Entrenamendua",
+      "facilities": "Instalazioak",
+      "communication": "Komunikazioa",
+      "other": "Beste bat"
+    },
+    "message": "Zure iradokizuna",
+    "message_placeholder": "Idatzi zure iradokizuna hemen...",
+    "submit": "Bidali",
+    "success": "Eskerrik asko zure iradokizunagatik! Arreta handiz irakurriko dugu.",
+    "error": "Zerbait gaizki joan da. Saiatu berriro mesedez."
+  }
+}

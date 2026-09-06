@@ -1,0 +1,26 @@
+{
+  "page_title": "Izena Eman",
+  "page_subtitle": "Hasi zure eskubaloia bidaia gurekin",
+  "who": {
+    "title": "Nor sartu daiteke?",
+    "body": "Bergara Eskubaloian 8 eta 18 urte bitarteko haurrak eta gazteak ongi etorriak dira. Seniorrean, 18 urtetik gorako jokalari guztiek parte hartu dezakete. Ez da esperientziarik behar: hasiberriak ere ongi etorriak dira."
+  },
+  "categories": {
+    "title": "Kategoriak",
+    "name": "Kategoria",
+    "ages": "Adina",
+    "fee": "Kuota (gutxi gorabeherakoa)"
+  },
+  "process": {
+    "title": "Nola izena eman?",
+    "step1": { "title": "Harremanetan jarri", "body": "Idatzi mezu bat, deitu edo Instagram bidez harremanetan jarri. Gure taldeak azkar erantzungo dizu." },
+    "step2": { "title": "Proba Entrenamendua", "body": "Nahi izanez gero, proba entrenamendu batera etortzea gomendatzen dugu. Honek taldearekin egoteko aukera emango dizu ezertara konpromititu barik." },
+    "step3": { "title": "Dokumentazioa", "body": "Izena emateko dokumentazio txikia bete beharko duzu: izen-abizenak, jaiotze data, mediku ziurtagiria eta argazki bat." },
+    "step4": { "title": "Hasi kirolarekin!", "body": "Dokumentazioa behin onartuta, zure semea edo alaba taldekide izango da!" }
+  },
+  "contact_cta": {
+    "title": "Galderarik duzu?",
+    "body": "Ez duzu ezer galduko galdetzearren. Gurekin harremanetan jar zaitez eta pozik lagunduko dizugu.",
+    "cta": "Harremanetan jarri"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "page_title": "Inscripción",
+  "page_subtitle": "Empieza tu camino en el balonmano con nosotros",
+  "who": {
+    "title": "¿Quién puede unirse?",
+    "body": "En Bergara Eskubaloia son bienvenidos niños y jóvenes de entre 8 y 18 años. En sénior, pueden participar todos los jugadores mayores de 18 años. No se requiere experiencia previa: los principiantes también son bienvenidos."
+  },
+  "categories": {
+    "title": "Categorías",
+    "name": "Categoría",
+    "ages": "Edad",
+    "fee": "Cuota (orientativa)"
+  },
+  "process": {
+    "title": "¿Cómo inscribirse?",
+    "step1": { "title": "Contáctanos", "body": "Envíanos un mensaje, llámanos o contáctanos a través de Instagram. Nuestro equipo te responderá rápidamente." },
+    "step2": { "title": "Entrenamiento de Prueba", "body": "Si lo deseas, recomendamos venir a un entrenamiento de prueba. Esto te dará la oportunidad de estar con el equipo sin comprometerte a nada." },
+    "step3": { "title": "Documentación", "body": "Para inscribirte necesitarás completar una pequeña documentación: nombre y apellidos, fecha de nacimiento, certificado médico y una fotografía." },
+    "step4": { "title": "¡Empieza a jugar!", "body": "Una vez aceptada la documentación, ¡tu hijo/a ya será uno más del equipo!" }
+  },
+  "contact_cta": {
+    "title": "¿Tienes alguna pregunta?",
+    "body": "No perderás nada con preguntar. Ponte en contacto con nosotros y estaremos encantados de ayudarte.",
+    "cta": "Contactar"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "page_title": "Nuestros Equipos",
+  "page_subtitle": "Información sobre los equipos de cada categoría",
+  "categories": {
+    "benjamines": "Benjamines",
+    "alevines": "Alevines",
+    "infantiles": "Infantiles",
+    "cadetes": "Cadetes",
+    "juveniles": "Juveniles",
+    "senior": "Sénior"
+  },
+  "ages": {
+    "benjamines": "8-10 años",
+    "alevines": "10-12 años",
+    "infantiles": "12-14 años",
+    "cadetes": "14-16 años",
+    "juveniles": "16-18 años",
+    "senior": "+18 años"
+  },
+  "card": {
+    "coach": "Entrenador/a",
+    "players": "Jugadores",
+    "schedule": "Horario",
+    "age_range": "Rango de edad",
+    "contact": "Contactar"
+  },
+  "join_cta": {
+    "title": "¿Quieres apuntar a tu hijo/a a un equipo?",
+    "body": "Ponte en contacto con nosotros y nos aseguraremos de que haya un sitio para él/ella.",
+    "cta": "Inscribirse"
+  }
+}

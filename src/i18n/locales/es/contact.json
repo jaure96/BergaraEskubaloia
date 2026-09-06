@@ -1,0 +1,34 @@
+{
+  "page_title": "Contacto",
+  "page_subtitle": "Ponte en contacto con nosotros",
+  "form": {
+    "title": "Enviar Mensaje",
+    "name": "Nombre",
+    "name_placeholder": "Tu nombre",
+    "email": "Correo electrónico",
+    "email_placeholder": "tu@email.com",
+    "phone": "Teléfono (opcional)",
+    "phone_placeholder": "+34 600 000 000",
+    "subject": "Asunto",
+    "subject_placeholder": "¿Cómo podemos ayudarte?",
+    "message": "Mensaje",
+    "message_placeholder": "Escribe tu mensaje aquí...",
+    "submit": "Enviar Mensaje",
+    "success": "¡Hemos recibido tu mensaje. Te responderemos pronto!",
+    "error": "Algo salió mal. Por favor, inténtalo de nuevo."
+  },
+  "info": {
+    "title": "Información de Contacto",
+    "address": "Dirección",
+    "address_value": "Bergara, Gipuzkoa",
+    "phone": "Teléfono",
+    "email": "Correo electrónico",
+    "instagram": "Instagram",
+    "whatsapp": "WhatsApp",
+    "whatsapp_cta": "Escribir por WhatsApp"
+  },
+  "social": {
+    "title": "Redes Sociales",
+    "follow": "Síguenos en redes sociales"
+  }
+}

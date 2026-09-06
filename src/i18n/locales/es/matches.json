@@ -1,0 +1,24 @@
+{
+  "page_title": "Partidos",
+  "page_subtitle": "Próximos partidos y actividades",
+  "upcoming": {
+    "title": "Próximos Partidos",
+    "home": "En casa",
+    "away": "Fuera",
+    "venue": "Lugar",
+    "vs": "vs",
+    "date": "Fecha",
+    "time": "Hora",
+    "empty": "No hay partidos programados por el momento. ¡Pronto actualizaremos!"
+  },
+  "activities": {
+    "title": "Actividades y Eventos",
+    "subtitle": "Fechas y eventos importantes"
+  },
+  "social": {
+    "title": "En Redes Sociales",
+    "subtitle": "Mira nuestras últimas actualizaciones en Instagram",
+    "follow_cta": "Seguir @bergaraeskubaloia"
+  },
+  "no_matches": "No hay partidos programados por el momento. ¡Pronto actualizaremos!"
+}
